@@ -1,0 +1,160 @@
+LABORATORIO DE BACKTRACKING
+Busqueda de salida en laberintos
+
+
+-------------------------------------
+Prueba: 5x5
+Solucion encontrada: true
+Tiempo: 0.0101 ms
+Llamadas recursivas: 29
+Retrocesos: 2
+Profundidad maxima: 9
+
+Laberinto final:
+2 2 2 0 2 
+0 0 2 0 2 
+1 1 2 2 2 
+1 0 0 0 2 
+1 1 1 1 2 
+
+Leyenda:
+0 = pared
+1 = espacio libre
+2 = camino recorrido o nodo explorado
+
+-------------------------------------
+Prueba: 10x10
+Solucion encontrada: true
+Tiempo: 0.0093 ms
+Llamadas recursivas: 60
+Retrocesos: 0
+Profundidad maxima: 24
+
+Laberinto final:
+2 2 2 0 2 2 2 2 2 2 
+0 0 2 0 2 0 0 0 0 2 
+1 1 2 2 2 1 1 0 2 2 
+1 0 0 0 0 0 1 0 2 0 
+1 1 1 1 1 0 1 1 2 0 
+0 0 0 0 1 0 0 0 2 2 
+1 1 1 0 1 1 1 0 0 2 
+1 0 1 1 1 0 1 1 1 2 
+1 0 0 0 1 0 0 0 0 2 
+1 1 1 1 1 1 1 1 1 2 
+
+Leyenda:
+0 = pared
+1 = espacio libre
+2 = camino recorrido o nodo explorado
+
+-------------------------------------
+Prueba: 20x20
+Solucion encontrada: false
+Tiempo: 0.0795 ms
+Llamadas recursivas: 513
+Retrocesos: 128
+Profundidad maxima: 118
+
+Laberinto final:
+2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
+2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
+2 2 2 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+2 2 2 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+2 2 2 2 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 2 2 2 
+1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
+1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
+1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
+1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
+1 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
+1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
+1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
+1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
+1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
+1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
+1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
+
+Leyenda:
+0 = pared
+1 = espacio libre
+2 = camino recorrido o nodo explorado
+
+RETO 2 - CAMBIO DE ORDEN DE EXPLORACION
+
+-------------------------------------
+Prueba: Orden anterior
+Solucion encontrada: true
+Tiempo: 0.0064 ms
+Llamadas recursivas: 29
+Retrocesos: 2
+Profundidad maxima: 9
+
+Laberinto final:
+2 2 2 0 2 
+0 0 2 0 2 
+1 1 2 2 2 
+1 0 0 0 2 
+1 1 1 1 2 
+
+Leyenda:
+0 = pared
+1 = espacio libre
+2 = camino recorrido o nodo explorado
+
+-------------------------------------
+Prueba: Orden nuevo
+Solucion encontrada: true
+Tiempo: 9.0E-4 ms
+Llamadas recursivas: 13
+Retrocesos: 0
+Profundidad maxima: 8
+
+Laberinto final:
+2 2 2 0 1 
+0 0 2 0 1 
+1 1 2 2 2 
+1 0 0 0 2 
+1 1 1 1 2 
+
+Leyenda:
+0 = pared
+1 = espacio libre
+2 = camino recorrido o nodo explorado
+
+RETO 3 - LABERINTO IMPOSIBLE
+
+-------------------------------------
+Prueba: Laberinto sin solucion
+Solucion encontrada: false
+Tiempo: 0.002 ms
+Llamadas recursivas: 45
+Retrocesos: 11
+Profundidad maxima: 11
+
+Laberinto final:
+2 2 2 0 1 
+0 0 2 0 1 
+2 2 2 0 1 
+2 0 0 0 1 
+2 2 2 0 1 
+
+Leyenda:
+0 = pared
+1 = espacio libre
+2 = camino recorrido o nodo explorado
+
+
+TABLA DE RESULTADOS
+---------------------------------------------------------------
+Tamaño                    Tiempo(ms)      Llamadas        Retrocesos     
+---------------------------------------------------------------
+5x5                       0,0101          29              2              
+10x10                     0,0093          60              0              
+20x20                     0,0795          513             128            
+Orden anterior            0,0064          29              2              
+Orden nuevo               0,0009          13              0              
+Laberinto sin solucion    0,0020          45              11             
+---------------------------------------------------------------

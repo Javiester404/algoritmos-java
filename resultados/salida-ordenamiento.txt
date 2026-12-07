@@ -1,0 +1,81 @@
+LABORATORIO: OLIMPIADAS DE LA ORDENACION
+Repeticiones por prueba: 10
+Medicion: System.nanoTime()
+
+==============================================================
+ESTADO DE DATOS: ALEATORIO
+==============================================================
+n            | Algoritmo                 | Media 10 ejec.     | Altura h     | Nota                     
+----------------------------------------------------------------------------------------------
+10000        | Bubble Sort               | 135,39 ms          | N/A          | Correcto                 
+10000        | Merge Sort                | 3,70 ms            | 15           | Correcto                 
+10000        | Quick Sort Random         | 3,84 ms            | 36           | Correcto                 
+10000        | Quick Sort Primer Pivote  | 1,03 ms            | 31           | Correcto                 
+Ahorro estimado CO2 al migrar Bubble -> Quick Random para n=10000 y datos ALEATORIO: 4275,0975 kg CO2/anio
+
+100000       | Bubble Sort               | No ejecutado       | N/A          | Omitido: O(n^2) muy costoso
+100000       | Merge Sort                | 12,97 ms           | 18           | Correcto                 
+100000       | Quick Sort Random         | 10,09 ms           | 43           | Correcto                 
+100000       | Quick Sort Primer Pivote  | No ejecutado       | 100000       | Omitido: h tiende a n    
+Ahorro CO2 no calculado: Bubble no fue ejecutado para este tamano.
+
+1000000      | Bubble Sort               | No ejecutado       | N/A          | Omitido: O(n^2) muy costoso
+1000000      | Merge Sort                | 147,33 ms          | 21           | Correcto                 
+1000000      | Quick Sort Random         | 116,15 ms          | 53           | Correcto                 
+1000000      | Quick Sort Primer Pivote  | No ejecutado       | 1000000      | Omitido: h tiende a n    
+Ahorro CO2 no calculado: Bubble no fue ejecutado para este tamano.
+
+==============================================================
+ESTADO DE DATOS: ORDENADO
+==============================================================
+n            | Algoritmo                 | Media 10 ejec.     | Altura h     | Nota                     
+----------------------------------------------------------------------------------------------
+10000        | Bubble Sort               | 0,0041 ms          | N/A          | Correcto                 
+10000        | Merge Sort                | 0,4312 ms          | 15           | Correcto                 
+10000        | Quick Sort Random         | 0,3763 ms          | 31           | Correcto                 
+10000        | Quick Sort Primer Pivote  | 40,82 ms           | 9999         | Correcto                 
+Ahorro estimado CO2 al migrar Bubble -> Quick Random para n=10000 y datos ORDENADO: -12,0946 kg CO2/anio
+
+100000       | Bubble Sort               | No ejecutado       | N/A          | Omitido: O(n^2) muy costoso
+100000       | Merge Sort                | 5,35 ms            | 18           | Correcto                 
+100000       | Quick Sort Random         | 5,09 ms            | 43           | Correcto                 
+100000       | Quick Sort Primer Pivote  | No ejecutado       | 100000       | Omitido: h tiende a n    
+Ahorro CO2 no calculado: Bubble no fue ejecutado para este tamano.
+
+1000000      | Bubble Sort               | No ejecutado       | N/A          | Omitido: O(n^2) muy costoso
+1000000      | Merge Sort                | 61,05 ms           | 21           | Correcto                 
+1000000      | Quick Sort Random         | 56,58 ms           | 54           | Correcto                 
+1000000      | Quick Sort Primer Pivote  | No ejecutado       | 1000000      | Omitido: h tiende a n    
+Ahorro CO2 no calculado: Bubble no fue ejecutado para este tamano.
+
+==============================================================
+ESTADO DE DATOS: INVERSO
+==============================================================
+n            | Algoritmo                 | Media 10 ejec.     | Altura h     | Nota                     
+----------------------------------------------------------------------------------------------
+10000        | Bubble Sort               | 71,98 ms           | N/A          | Correcto                 
+10000        | Merge Sort                | 0,3826 ms          | 15           | Correcto                 
+10000        | Quick Sort Random         | 0,4938 ms          | 32           | Correcto                 
+10000        | Quick Sort Primer Pivote  | 58,17 ms           | 9999         | Correcto                 
+Ahorro estimado CO2 al migrar Bubble -> Quick Random para n=10000 y datos INVERSO: 2323,3389 kg CO2/anio
+
+100000       | Bubble Sort               | No ejecutado       | N/A          | Omitido: O(n^2) muy costoso
+100000       | Merge Sort                | 4,86 ms            | 18           | Correcto                 
+100000       | Quick Sort Random         | 5,57 ms            | 42           | Correcto                 
+100000       | Quick Sort Primer Pivote  | No ejecutado       | 100000       | Omitido: h tiende a n    
+Ahorro CO2 no calculado: Bubble no fue ejecutado para este tamano.
+
+1000000      | Bubble Sort               | No ejecutado       | N/A          | Omitido: O(n^2) muy costoso
+1000000      | Merge Sort                | 60,41 ms           | 21           | Correcto                 
+1000000      | Quick Sort Random         | 60,72 ms           | 53           | Correcto                 
+1000000      | Quick Sort Primer Pivote  | No ejecutado       | 1000000      | Omitido: h tiende a n    
+Ahorro CO2 no calculado: Bubble no fue ejecutado para este tamano.
+
+==============================================================
+CONCLUSION TEORICA
+==============================================================
+Bubble Sort puede ser O(n) si el arreglo ya esta ordenado, pero en promedio y peor caso es O(n^2).
+Merge Sort mantiene O(n log n) porque divide el arreglo en mitades y su altura h se aproxima a log2(n).
+Quick Sort Random normalmente trabaja en O(n log n), porque el pivote aleatorio ayuda a equilibrar la recursion.
+Quick Sort con primer pivote sobre datos ordenados se degrada: el arbol recursivo se vuelve unilateral y h tiende a n.
+Desde la computacion verde, elegir algoritmos eficientes reduce tiempo de CPU, energia consumida y emisiones de CO2.
