@@ -255,6 +255,7 @@ public class LaberintoBacktracking {
         laberinto[4][3] = 1;
         laberinto[5][14] = 1;
         laberinto[10][4] = 1;
+        laberinto[10][16] = 1; // paso por la pared de la fila 10: sin esta celda el laberinto no tiene salida
         laberinto[14][12] = 1;
         laberinto[15][5] = 1;
 

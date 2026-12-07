@@ -5,7 +5,7 @@ Busqueda de salida en laberintos
 -------------------------------------
 Prueba: 5x5
 Solucion encontrada: true
-Tiempo: 0.0101 ms
+Tiempo: 0.0114 ms
 Llamadas recursivas: 29
 Retrocesos: 2
 Profundidad maxima: 9
@@ -25,7 +25,7 @@ Leyenda:
 -------------------------------------
 Prueba: 10x10
 Solucion encontrada: true
-Tiempo: 0.0093 ms
+Tiempo: 0.0094 ms
 Llamadas recursivas: 60
 Retrocesos: 0
 Profundidad maxima: 24
@@ -49,11 +49,11 @@ Leyenda:
 
 -------------------------------------
 Prueba: 20x20
-Solucion encontrada: false
-Tiempo: 0.0795 ms
-Llamadas recursivas: 513
-Retrocesos: 128
-Profundidad maxima: 118
+Solucion encontrada: true
+Tiempo: 0.182999 ms
+Llamadas recursivas: 782
+Retrocesos: 116
+Profundidad maxima: 137
 
 Laberinto final:
 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
@@ -62,20 +62,20 @@ Laberinto final:
 2 2 2 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
 2 2 2 2 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 2 2 2 
-1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
-1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
-1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
-1 1 1 0 1 1 1 1 1 1 1 1 0 2 2 2 2 2 2 2 
-1 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
-1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
-1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
-1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
-1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
-1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
-1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
-1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 
-1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
-1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
+1 1 1 0 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+1 1 1 0 1 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 
+1 1 1 0 1 1 1 1 1 1 1 2 0 2 1 1 1 1 1 2 
+1 1 1 0 1 1 1 1 1 1 1 2 2 2 1 1 1 1 1 2 
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 
 
 Leyenda:
 0 = pared
@@ -87,7 +87,7 @@ RETO 2 - CAMBIO DE ORDEN DE EXPLORACION
 -------------------------------------
 Prueba: Orden anterior
 Solucion encontrada: true
-Tiempo: 0.0064 ms
+Tiempo: 0.0088 ms
 Llamadas recursivas: 29
 Retrocesos: 2
 Profundidad maxima: 9
@@ -107,7 +107,7 @@ Leyenda:
 -------------------------------------
 Prueba: Orden nuevo
 Solucion encontrada: true
-Tiempo: 9.0E-4 ms
+Tiempo: 8.99E-4 ms
 Llamadas recursivas: 13
 Retrocesos: 0
 Profundidad maxima: 8
@@ -129,7 +129,7 @@ RETO 3 - LABERINTO IMPOSIBLE
 -------------------------------------
 Prueba: Laberinto sin solucion
 Solucion encontrada: false
-Tiempo: 0.002 ms
+Tiempo: 0.0018 ms
 Llamadas recursivas: 45
 Retrocesos: 11
 Profundidad maxima: 11
@@ -151,10 +151,10 @@ TABLA DE RESULTADOS
 ---------------------------------------------------------------
 Tamaño                    Tiempo(ms)      Llamadas        Retrocesos     
 ---------------------------------------------------------------
-5x5                       0,0101          29              2              
-10x10                     0,0093          60              0              
-20x20                     0,0795          513             128            
-Orden anterior            0,0064          29              2              
+5x5                       0,0114          29              2              
+10x10                     0,0094          60              0              
+20x20                     0,1830          782             116            
+Orden anterior            0,0088          29              2              
 Orden nuevo               0,0009          13              0              
-Laberinto sin solucion    0,0020          45              11             
+Laberinto sin solucion    0,0018          45              11             
 ---------------------------------------------------------------

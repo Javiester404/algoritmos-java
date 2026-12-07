@@ -71,14 +71,14 @@ Busca un camino desde la esquina superior izquierda hasta la inferior derecha. A
 |---|---|---|---|---|
 | 5x5 | Sí | 29 | 2 | 9 |
 | 10x10 | Sí | 60 | 0 | 24 |
-| 20x20 | No (ver nota) | 513 | 128 | 118 |
+| 20x20 | Sí | 782 | 116 | 137 |
 | 5x5 – orden ↑ → ↓ ← | Sí | 29 | 2 | 9 |
 | 5x5 – orden → ↓ ↑ ← | Sí | **13** | **0** | 8 |
 | Laberinto sin solución | No | 45 | 11 | 11 |
 
 - **Orden de exploración:** en el mismo laberinto de 5x5, empezar por la derecha y hacia abajo (hacia donde está la salida) baja de 29 a 13 llamadas y elimina los retrocesos.
 - **Laberinto imposible:** el algoritmo recorre todas las celdas alcanzables antes de concluir que no hay salida.
-- **Nota sobre el 20x20:** tal como está definido, este laberinto **no tiene salida**. Las paredes de la fila 5, la fila 10 y la columna 12 encierran la zona de la esquina inferior derecha. El algoritmo explora todo lo alcanzable (513 llamadas, 128 retrocesos) y responde correctamente que no hay camino.
+- **El 20x20 es el caso más exigente:** el camino baja por la derecha, cruza la pared de la fila 10 por la abertura `[10][16]`, vuelve a la izquierda por `[14][12]` y llega a la meta por abajo. Antes, el algoritmo entra en varios callejones sin salida: 782 llamadas, 116 retrocesos y una recursión de 137 niveles de profundidad.
 
 ---
 
